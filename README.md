@@ -1,16 +1,48 @@
-# React + Vite
+# Summarizo — NLP Key Phrase Extraction (frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This frontend is a small React + Vite app that provides a UI for extracting key phrases from text. The app is named "Summarizo" and is intended to be paired with a backend or client-side NLP module that performs the actual extraction.
 
-Currently, two official plugins are available:
+Current behavior
+- The UI allows pasting or typing text, shows simple statistics (characters, words, lines) and an output area.
+- The `Key Phrases` list in the current `src/App.jsx` is a placeholder (static examples). The `Analyze` button currently computes only counts and echoes the input.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Goal
+- Provide a clean UI for users to get extracted key phrases from text and to preview or copy results.
+- Integrate a real key-phrase extraction implementation (server-side or in-browser) and surface results in the `Output` area.
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+Install dependencies:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+```
+
+Run dev server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview production build locally:
+
+```bash
+npm run preview
+```
+
+Repository structure (relevant files)
+- `src/App.jsx` — main UI and `analyze()` placeholder
+- `src/main.jsx` — app entry
+- `src/App.css` — styles
+- `public/` — static assets
+- `package.json` — scripts and deps
+
+
+
+
